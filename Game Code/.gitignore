@@ -1,0 +1,9 @@
+# Place files (binary/huge; the game itself lives on Roblox)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo / tooling output
+sourcemap.json
+build/

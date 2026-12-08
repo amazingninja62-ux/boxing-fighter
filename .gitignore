@@ -1,0 +1,17 @@
+# Obsidian per-device UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Roblox / Rojo build outputs and Studio lock files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+sourcemap.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
